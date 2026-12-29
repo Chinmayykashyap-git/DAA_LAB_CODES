@@ -7,7 +7,7 @@ This repository contains Java implementations of the problems covered in the Des
 The codes are organized according to the lab sessions and problem numbers for easy reference and practice.
 ..
 ..
-.
+..
 ## Table of Contents
 
 - [Experiment 1: Sorting & Linear Array Algorithms](#experiment-1-sorting--linear-array-algorithms)
